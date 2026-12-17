@@ -1,19 +1,89 @@
-# Shakil Khan — Portfolio
+<div align="center">
 
-Personal portfolio website of Shakil Khan, AI Developer & SaaS Builder from Bangladesh.
+# 🌐 Shakil Khan — Portfolio
 
-**🌐 Live Portfolio:** [https://shakilkhan11265.netlify.app/](https://shakilkhan11265.netlify.app/)
+### AI Solutions Developer & Web Designer from Jessore, Bangladesh 🇧🇩
 
-## About
-- Building AI applications and automation tools
-- Learning and building with Python
-- Interested in Web Development and AI Micro SaaS
+[![Live Demo](https://img.shields.io/badge/Live_Portfolio-Visit_Now-2ea44f?style=for-the-badge&logo=netlify&logoColor=white)](https://shakilkhan11265.netlify.app/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Netlify](https://img.shields.io/badge/Deployed_on-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://www.netlify.com/)
 
-## Featured Projects
-- [ai-chatbot-cli](https://github.com/holleshakilkhan-bit/ai-chatbot-cli) — Python terminal AI chatbot
-- [expense-tracker](https://github.com/holleshakilkhan-bit/expense-tracker) — Python expense tracker
-- [khan-website](https://github.com/holleshakilkhan-bit/khan-website) — Personal website
+**[🚀 Live Portfolio](https://shakilkhan11265.netlify.app/)** · **[💻 Source Code](https://github.com/holleshakilkhan-bit/shakil-portfolio)** · **[🐙 GitHub Profile](https://github.com/holleshakilkhan-bit)**
 
-## Connect
-- Portfolio: https://shakilkhan11265.netlify.app/
-- GitHub: https://github.com/holleshakilkhan-bit
+</div>
+
+---
+
+## 📖 About
+
+This is the personal portfolio website of **Shakil Khan**, an AI Solutions Developer & Web Designer and founder of **SmartLekha AI** and **Khan Enterprises**. The site presents his skills, services and live projects — from a full-stack AI SaaS platform to free Bangla tools used by everyday people in Bangladesh.
+
+> Building AI applications, automation tools and modern websites that solve real problems for Bangladeshi users.
+
+## ✨ Features
+
+- 🌙 **Modern dark theme** with smooth animations
+- 📱 **Fully responsive** — mobile, tablet and desktop
+- 💼 **Services section** — AI solutions, web design, automation
+- 🗂️ **Project showcase** with live demo links
+- 🛠️ **Skills & tech stack** overview
+- 📩 **Contact section** — email, WhatsApp and social links
+- ⚡ **Fast & lightweight** — static site deployed on Netlify
+
+## 🚀 Featured Projects
+
+| Project | Description | Live |
+| --- | --- | --- |
+| ✍️ **SmartLekha AI** | Full-stack AI SaaS for Bangladeshi users (Next.js, Supabase, Gemini) | [Visit](https://smartlekha-ai.vercel.app) |
+| 🚀 **Khan SaaS Suite** | 20 SaaS business tools in one suite | [Visit](https://holleshakilkhan-bit.github.io/khan-saas-suite/) |
+| 🧰 **Free Tools BD** | সাতটি ফ্রি বাংলা অনলাইন টুল — 7 free Bangla tools | [Visit](https://holleshakilkhan-bit.github.io/free-tools-bd/) |
+| 🍽️ **Restaurant Demo** | Responsive restaurant site with WhatsApp ordering | [Visit](https://holleshakilkhan-bit.github.io/restaurant-demo/) |
+| 🤖 **Khan AI Team** | Dashboard of 12 specialized AI agents | [Visit](https://holleshakilkhan-bit.github.io/khan-ai-team/) |
+
+## 🛠️ Tech Stack
+
+- **Frontend:** HTML5, CSS3, JavaScript, Next.js, TypeScript, Tailwind CSS
+- **Backend & Data:** Supabase, Python
+- **AI:** Google Gemini, AI automation, AI agents
+- **Deployment:** Netlify (portfolio), Vercel, GitHub Pages
+
+## 🚀 Getting Started
+
+Clone the repository and open the HTML file in your browser:
+
+```bash
+git clone https://github.com/holleshakilkhan-bit/shakil-portfolio.git
+cd shakil-portfolio
+```
+
+Or serve it locally:
+
+```bash
+npx serve .
+```
+
+The live version is deployed on **Netlify**: [shakilkhan11265.netlify.app](https://shakilkhan11265.netlify.app/)
+
+## 👤 Author
+
+**Shakil Khan** — AI Solutions Developer & Web Designer, Founder of SmartLekha AI & Khan Enterprises, from Jessore, Bangladesh 🇧🇩
+
+| Platform | Link |
+| --- | --- |
+| 🌐 Portfolio | [shakilkhan11265.netlify.app](https://shakilkhan11265.netlify.app/) |
+| 🐙 GitHub | [@holleshakilkhan-bit](https://github.com/holleshakilkhan-bit) |
+| 💼 Fiverr | [fiverr.com/shakilkhan11265](https://www.fiverr.com/shakilkhan11265) |
+| ▶️ YouTube | [@AIwithShakilKhan](https://www.youtube.com/@AIwithShakilKhan) |
+| ✉️ Email | [holle.shakilkhan@gmail.com](mailto:holle.shakilkhan@gmail.com) |
+
+---
+
+<div align="center">
+
+💬 **Have a project in mind? Let's build something amazing together!**
+
+Made with ❤️ in Jessore, Bangladesh 🇧🇩
+
+</div>
