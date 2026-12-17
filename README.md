@@ -2,6 +2,8 @@
 
 Personal portfolio website of Shakil Khan, AI Developer & SaaS Builder from Bangladesh.
 
+**🌐 Live Portfolio:** [https://shakilkhan11265.netlify.app/](https://shakilkhan11265.netlify.app/)
+
 ## About
 - Building AI applications and automation tools
 - Learning and building with Python
@@ -13,4 +15,5 @@ Personal portfolio website of Shakil Khan, AI Developer & SaaS Builder from Bang
 - [khan-website](https://github.com/holleshakilkhan-bit/khan-website) — Personal website
 
 ## Connect
+- Portfolio: https://shakilkhan11265.netlify.app/
 - GitHub: https://github.com/holleshakilkhan-bit
