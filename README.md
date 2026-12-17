@@ -101,3 +101,9 @@ Made with ❤️ in Jessore, Bangladesh 🇧🇩
 [![Shakil Khan Portfolio live site screenshot](https://api.microlink.io/?url=https%3A%2F%2Fshakilkhan11265.netlify.app%2F&screenshot=true&meta=false&embed=screenshot.url)](https://shakilkhan11265.netlify.app/)
 
 *Live screenshot of [shakilkhan11265.netlify.app](https://shakilkhan11265.netlify.app/) — click the image to open the live demo.*
+
+## Automation
+
+<!-- automation-note:start -->
+> Automation note: CI code testing, code quality checks, CodeQL security scanning and Dependabot dependency updates are enabled via GitHub Actions. Last automated README check: 2026-12-17 (UTC).
+<!-- automation-note:end -->
