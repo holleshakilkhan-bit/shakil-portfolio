@@ -87,3 +87,17 @@ The live version is deployed on **Netlify**: [shakilkhan11265.netlify.app](https
 Made with ❤️ in Jessore, Bangladesh 🇧🇩
 
 </div>
+
+---
+
+## 🚀 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_the_Live_Site-2ea44f?style=for-the-badge)](https://shakilkhan11265.netlify.app/)
+
+**👉 [Open the live demo: shakilkhan11265.netlify.app](https://shakilkhan11265.netlify.app/)**
+
+## 📸 Screenshot
+
+[![Shakil Khan Portfolio live site screenshot](https://api.microlink.io/?url=https%3A%2F%2Fshakilkhan11265.netlify.app%2F&screenshot=true&meta=false&embed=screenshot.url)](https://shakilkhan11265.netlify.app/)
+
+*Live screenshot of [shakilkhan11265.netlify.app](https://shakilkhan11265.netlify.app/) — click the image to open the live demo.*
